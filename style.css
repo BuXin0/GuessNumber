@@ -1,0 +1,147 @@
+/* 原有样式保持不变，新增以下内容 */
+.history-title {
+    color: #666;
+    font-size: 14px;
+    text-align: left;
+    margin: 20px 0 8px;
+}
+
+.history-list {
+    min-height: 60px;
+    padding: 12px;
+    border-radius: 8px;
+    background-color: #f5f5f5;
+    text-align: left;
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* 全局样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", "PingFang SC", sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.game-wrapper {
+    background-color: #fff;
+    padding: 50px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+}
+
+/* 基础字体（桌面端） */
+.game-title {
+    color: #333;
+    font-size: 28px;
+    font-weight: 500;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+.game-desc {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.input-group {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+input {
+    flex: 1 1 220px;
+    padding: 14px 18px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 16px;
+    color: #333;
+    background-color: #fcfcfc;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #666;
+}
+
+button {
+    flex: 1 1 100px;
+    padding: 14px 20px;
+    background-color: #444;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #222;
+}
+
+.feedback {
+    min-height: 40px;
+    padding: 14px;
+    border-radius: 8px;
+    background-color: #f5f5f5;
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.congrats {
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #f8f8f8;
+}
+
+.congrats p {
+    color: #333;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+/* 移动端适配（屏幕宽度≤480px） */
+@media (max-width: 480px) {
+    .game-wrapper {
+        padding: 40px 25px;
+    }
+    .game-title {
+        font-size: 24px;
+    }
+    .game-desc {
+        font-size: 13px;
+        margin-bottom: 25px;
+    }
+    input, button {
+        font-size: 15px;
+        padding: 12px 16px;
+    }
+    .feedback {
+        font-size: 15px;
+        padding: 12px;
+    }
+    .congrats p {
+        font-size: 18px;
+    }
+}
