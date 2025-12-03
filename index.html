@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数字猜想游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="game-wrapper">
+    <h1 class="game-title">数字猜想</h1>
+    <p class="game-desc">请输入 1~1000 之间的数字</p>
+    <div class="input-group">
+        <input type="number" id="guessInput" min="1" max="100" placeholder="输入数字">
+        <button id="submitBtn">提交</button>
+    </div>
+    <!-- 新增：提交记录区域 -->
+    <div class="history-title">提交记录</div>
+    <div class="history-list" id="historyList"></div>
+
+    <div class="feedback" id="feedback"></div>
+    <div class="congrats" id="congrats" style="display: none;">
+        <p>Bingo！</p>
+        <button id="restartBtn">再来一局</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
